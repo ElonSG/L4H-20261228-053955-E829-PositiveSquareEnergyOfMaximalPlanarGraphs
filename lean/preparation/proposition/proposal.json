@@ -1,0 +1,103 @@
+{
+  "clauses": [
+    {
+      "excerpt": "planar graph",
+      "id": "planarity",
+      "lean_fragment": "Continuous (c i j) ∧ Function.Injective (c i j)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "maximal planar graph",
+      "id": "maximal",
+      "lean_fragment": "planeDrawing G ∧ ¬ ∃ H : SimpleGraph (Fin n), G < H ∧ planeDrawing H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "order $n \\ge 10$",
+      "id": "order",
+      "lean_fragment": "∀ (n : ℕ), 10 ≤ n → ∀ G : SimpleGraph (Fin n),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$s^+(G) \\ge 3n$",
+      "id": "positive",
+      "lean_fragment": "∑ i : Fin n, (max ((G.isHermitian_adjMatrix ℝ).eigenvalues i) 0) ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$s^+(G) \\ge 3n$",
+      "id": "bound",
+      "lean_fragment": "edgeMaximalPlanar G → 3 * (n : ℝ) ≤ positiveSquareEnergy G",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2ca5b78ad240460a050894913b7cb02bad4f6655",
+  "reading": {
+    "en": {
+      "contribution": "The formulation quantifies over every planar drawing when testing edge maximality and sums the positive adjacency eigenvalues after squaring each with its multiplicity.",
+      "credit": "Elphick and Linz asked the earlier comparison question. Akbari, Kumar, Mohar, Pragada and Zhang proposed the stronger bound. Correia reports restricted cases.",
+      "motivation": "Triangulations of the sphere have a fixed number of edges at each order. Does their adjacency spectrum always favor the positive side by a fixed amount once there are ten vertices?",
+      "statement": "Every maximal planar graph $G$ with $n\\ge 10$ vertices satisfies $s^+(G)\\ge 3n$, where $s^+(G)$ is the sum of the squares of all positive adjacency eigenvalues counted with multiplicity.",
+      "title": "Positive square energy of maximal planar graphs"
+    },
+    "zh": {
+      "contribution": "形式化在判断能否继续添边时允许重新绘图，并将邻接矩阵的每个正特征值按重数逐个平方后求和。",
+      "credit": "Elphick 和 Linz 提出了早期比较问题。Akbari、Kumar、Mohar、Pragada 和 Zhang 提出了更强的下界。Correia 给出了部分情形的结果。",
+      "motivation": "顶点数固定时，球面三角剖分的边数也固定。从十个顶点起，正特征值的平方和能否始终比负特征值的平方和多出一个固定量？",
+      "statement": "每个顶点数为 $n\\ge 10$ 的极大平面图 $G$ 都满足 $s^+(G)\\ge 3n$，其中 $s^+(G)$ 是邻接矩阵所有正特征值按重数计入的平方和。",
+      "title": "极大平面图的正特征值平方和"
+    }
+  },
+  "repository": "lean4human/L4H-20261228-053955-E829-PositiveSquareEnergyOfMaximalPlanarGraphs",
+  "review_scope": {
+    "boundary_cases": "Order ten is included. Distinct edges may meet at common endpoints. An eigenvalue equal to zero contributes zero. The lower bound is inclusive.",
+    "correspondence": {
+      "conclusion": "The ordinary real adjacency matrix is Hermitian. Its indexed eigenvalues include multiplicities. Taking the maximum with zero before squaring suppresses precisely the nonpositive part. The natural vertex count is converted to a real number in the comparison.",
+      "correspondence": "Number the vertices from zero and orient each undirected edge by that order. A drawing supplies the arc family, completed arbitrarily on unused pairs. Conversely the restrictions to ordered edges of any witness yield a drawing with intersections only at shared endpoints. Relabeling conjugates the matrix by a permutation and preserves the eigenvalue multiset.",
+      "definitions": "An injective map places the vertices in the real plane. Each edge in increasing endpoint order has an injective continuous arc on the closed unit interval, with its interior disjoint from all vertices. A point in the interior of one arc cannot lie on another edge. Pairs in the opposite order and nonedges impose no constraints.",
+      "hypotheses": "Strict graph order means proper inclusion of edge sets on the fixed vertex type. Existence of a larger drawable graph is equivalent to being able to add a missing edge, since one may restrict a drawing to any subgraph. Each graph can use its own drawing.",
+      "reviewer": "site-review-O4QHXe9a74IB7yW2T5HZyOQP1qJW8NR13Y4oYvJ8rl8",
+      "scope": "There are no restrictions on degrees, hubs, connectivity beyond maximal planarity, or the shape of the faces in a chosen drawing.",
+      "source_statement": "Part (i) uses maximal planar graphs of every order at least ten. Part (ii) concerns outerplanar graphs and has its own hypothesis and lower bound."
+    },
+    "dependencies": "Mathlib supplies simple graphs, adjacency matrices, their Hermitian spectrum, continuous maps, the unit interval and finite sums. No inequality about planar graphs is assumed.",
+    "domains": "The vertex type has exactly the prescribed finite cardinality. Edges form an undirected simple graph, the parameter interval includes both endpoints and the spectrum is real.",
+    "nonvacuity": "On any fixed finite vertex set the empty graph has a drawing using distinct points on a line. The finite partially ordered set of drawable graphs is therefore nonempty and has a maximal element. This also applies at order ten.",
+    "preparer": "site-publication-2ca5b78ad240460a050894913b7cb02bad4f6655",
+    "reviewer": "site-review-O4QHXe9a74IB7yW2T5HZyOQP1qJW8NR13Y4oYvJ8rl8",
+    "source_sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
+    "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Saieed Akbari",
+      "Hitesh Kumar",
+      "Bojan Mohar",
+      "Shivaramakrishna Pragada",
+      "Shengtong Zhang"
+    ],
+    "locator": "Section 9, page 22, Conjecture 9.5(i)",
+    "path": "README.md",
+    "prior_credit": "Elphick and Linz asked about a comparison with half the total. Akbari, Kumar, Mohar, Pragada and Zhang proposed the stronger bound. Correia treats special cases including bounded maximum degree.",
+    "revision": "2ca5b78ad240460a050894913b7cb02bad4f6655",
+    "sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5"
+  },
+  "source_digest": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
+  "sources": {
+    "README.md": {
+      "sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.LapMatrix\nimport Mathlib.Analysis.Matrix.Spectrum\nimport Mathlib.Topology.UnitInterval\n\ndef planeDrawing {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  ∃ (p : Fin n → ℝ × ℝ) (c : Fin n → Fin n → unitInterval → ℝ × ℝ),\n    Function.Injective p ∧\n    (∀ i j, i < j → G.Adj i j →\n      Continuous (c i j) ∧ Function.Injective (c i j) ∧\n      c i j 0 = p i ∧ c i j 1 = p j ∧\n      ∀ t, t ≠ 0 → t ≠ 1 → ∀ v, c i j t ≠ p v) ∧\n    (∀ i j k l, i < j → k < l → G.Adj i j → G.Adj k l →\n      ∀ s t, s ≠ 0 → s ≠ 1 → c i j s = c k l t → i = k ∧ j = l)\n\ndef edgeMaximalPlanar {n : ℕ} (G : SimpleGraph (Fin n)) : Prop :=\n  planeDrawing G ∧ ¬ ∃ H : SimpleGraph (Fin n), G < H ∧ planeDrawing H\n\nopen scoped Classical in\nnoncomputable def positiveSquareEnergy {n : ℕ} (G : SimpleGraph (Fin n)) : ℝ :=\n  ∑ i : Fin n, (max ((G.isHermitian_adjMatrix ℝ).eigenvalues i) 0) ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ), 10 ≤ n → ∀ G : SimpleGraph (Fin n),\n    edgeMaximalPlanar G → 3 * (n : ℝ) ≤ positiveSquareEnergy G\n",
+    "state": "preparing",
+    "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529"
+  },
+  "target_id": "proposition"
+}

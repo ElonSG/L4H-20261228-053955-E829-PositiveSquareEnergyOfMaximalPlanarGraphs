@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529",
-      "source": {
-        "revision": "2ca5b78ad240460a050894913b7cb02bad4f6655",
-        "path": "README.md",
-        "sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
-        "authors": [
-          "Saieed Akbari",
-          "Hitesh Kumar",
-          "Bojan Mohar",
-          "Shivaramakrishna Pragada",
-          "Shengtong Zhang"
-        ],
-        "locator": "Section 9, page 22, Conjecture 9.5(i)",
-        "prior_credit": "Elphick and Linz asked about a comparison with half the total. Akbari, Kumar, Mohar, Pragada and Zhang proposed the stronger bound. Correia treats special cases including bounded maximum degree."
-      },
       "reading": {
         "en": {
           "statement": "Every maximal planar graph $G$ with $n\\ge 10$ vertices satisfies $s^+(G)\\ge 3n$, where $s^+(G)$ is the sum of the squares of all positive adjacency eigenvalues counted with multiplicity.",
@@ -39,7 +23,47 @@
           "title": "极大平面图的正特征值平方和",
           "value": "边数决定了全部特征值的平方和。这个问题考察在每个足够大的球面三角剖分中，正特征值至少占其中多少。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Order ten is included. Distinct edges may meet at common endpoints. An eigenvalue equal to zero contributes zero. The lower bound is inclusive.",
+        "correspondence": {
+          "conclusion": "The ordinary real adjacency matrix is Hermitian. Its indexed eigenvalues include multiplicities. Taking the maximum with zero before squaring suppresses precisely the nonpositive part. The natural vertex count is converted to a real number in the comparison.",
+          "correspondence": "Number the vertices from zero and orient each undirected edge by that order. A drawing supplies the arc family, completed arbitrarily on unused pairs. Conversely the restrictions to ordered edges of any witness yield a drawing with intersections only at shared endpoints. Relabeling conjugates the matrix by a permutation and preserves the eigenvalue multiset.",
+          "definitions": "An injective map places the vertices in the real plane. Each edge in increasing endpoint order has an injective continuous arc on the closed unit interval, with its interior disjoint from all vertices. A point in the interior of one arc cannot lie on another edge. Pairs in the opposite order and nonedges impose no constraints.",
+          "hypotheses": "Strict graph order means proper inclusion of edge sets on the fixed vertex type. Existence of a larger drawable graph is equivalent to being able to add a missing edge, since one may restrict a drawing to any subgraph. Each graph can use its own drawing.",
+          "reviewer": "site-review-O4QHXe9a74IB7yW2T5HZyOQP1qJW8NR13Y4oYvJ8rl8",
+          "scope": "There are no restrictions on degrees, hubs, connectivity beyond maximal planarity, or the shape of the faces in a chosen drawing.",
+          "source_statement": "Part (i) uses maximal planar graphs of every order at least ten. Part (ii) concerns outerplanar graphs and has its own hypothesis and lower bound."
+        },
+        "dependencies": "Mathlib supplies simple graphs, adjacency matrices, their Hermitian spectrum, continuous maps, the unit interval and finite sums. No inequality about planar graphs is assumed.",
+        "domains": "The vertex type has exactly the prescribed finite cardinality. Edges form an undirected simple graph, the parameter interval includes both endpoints and the spectrum is real.",
+        "evidence": {
+          "audit_sha256": "f391bf257dda712bdf22f69753f1570594f13008618590c8b49513507548bf1a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3aca6a6bfcc96e73097d79cdec02301930f366ad0956a459acb70eb911173fd3"
+        },
+        "nonvacuity": "On any fixed finite vertex set the empty graph has a drawing using distinct points on a line. The finite partially ordered set of drawable graphs is therefore nonempty and has a maximal element. This also applies at order ten.",
+        "preparer": "site-publication-2ca5b78ad240460a050894913b7cb02bad4f6655",
+        "reviewer": "site-review-O4QHXe9a74IB7yW2T5HZyOQP1qJW8NR13Y4oYvJ8rl8",
+        "source_sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
+        "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529"
+      },
+      "source": {
+        "authors": [
+          "Saieed Akbari",
+          "Hitesh Kumar",
+          "Bojan Mohar",
+          "Shivaramakrishna Pragada",
+          "Shengtong Zhang"
+        ],
+        "locator": "Section 9, page 22, Conjecture 9.5(i)",
+        "path": "README.md",
+        "prior_credit": "Elphick and Linz asked about a comparison with half the total. Akbari, Kumar, Mohar, Pragada and Zhang proposed the stronger bound. Correia treats special cases including bounded maximum degree.",
+        "revision": "2ca5b78ad240460a050894913b7cb02bad4f6655",
+        "sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5"
+      },
+      "state": "ready",
+      "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529"
     }
   }
 }
