@@ -9,5 +9,37 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-053955-E829-PositiveSquareEnergyOfMaximalPlanarGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f6c86ffbd2d56abfa9d2fbe92de79709fd0dc6a0db67dbb0bedc48168f534529",
+      "source": {
+        "revision": "2ca5b78ad240460a050894913b7cb02bad4f6655",
+        "path": "README.md",
+        "sha256": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
+        "authors": [
+          "Saieed Akbari",
+          "Hitesh Kumar",
+          "Bojan Mohar",
+          "Shivaramakrishna Pragada",
+          "Shengtong Zhang"
+        ],
+        "locator": "Section 9, page 22, Conjecture 9.5(i)",
+        "prior_credit": "Elphick and Linz asked about a comparison with half the total. Akbari, Kumar, Mohar, Pragada and Zhang proposed the stronger bound. Correia treats special cases including bounded maximum degree."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every maximal planar graph $G$ with $n\\ge 10$ vertices satisfies $s^+(G)\\ge 3n$, where $s^+(G)$ is the sum of the squares of all positive adjacency eigenvalues counted with multiplicity.",
+          "title": "Positive square energy of maximal planar graphs",
+          "value": "The number of edges fixes the total squared spectrum. This question asks how much of it must lie on the positive side in every large enough triangulation of the sphere."
+        },
+        "zh": {
+          "statement": "每个顶点数为 $n\\ge 10$ 的极大平面图 $G$ 都满足 $s^+(G)\\ge 3n$，其中 $s^+(G)$ 是邻接矩阵所有正特征值按重数计入的平方和。",
+          "title": "极大平面图的正特征值平方和",
+          "value": "边数决定了全部特征值的平方和。这个问题考察在每个足够大的球面三角剖分中，正特征值至少占其中多少。"
+        }
+      }
+    }
+  }
 }
