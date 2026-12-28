@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An interior-interior meeting is excluded by the second implication. An interior-endpoint meeting is already excluded by the all-vertices condition.",
+      "clause": "planarity",
+      "conclusion": "Images of different edges can meet only at common endpoints. Reversing the parameter gives the drawing for the other orientation.",
+      "definitions": "The arcs are continuous injections from the real unit interval and their endpoints are the corresponding injectively positioned vertices.",
+      "dependencies": "The original page one defines the energy and page twenty-two gives the exact cutoff and class. Real symmetry makes the adjacency eigenvalue construction applicable.",
+      "hypotheses": "For each valid edge its interior is disjoint from all vertices and from every other valid edge. The indices need only be taken in one orientation because adjacency is symmetric.",
+      "nonvacuity": "Cone gluing to the two sides of an eight-cycle gives a planar bipyramid with ten vertices and twenty-four edges. The planar edge bound makes it edge maximal.",
+      "quantifiers": "The witness contains one position for every vertex and one arc for each adjacency with increasing index.",
+      "scope_and_credit": "Conjecture 9.5 part (i) belongs to Akbari and coauthors. Elphick and Linz ask the weaker bound. Correia proves the stronger bound in specified ranges and a separate hub estimate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At positive order a disconnected plane graph can be augmented by joining components after drawing them apart, so connectivity is implied by maximality.",
+      "clause": "maximal",
+      "conclusion": "No strictly larger planar graph is equivalent to failure of planarity after adding any one missing edge.",
+      "definitions": "Strict adjacency inclusion means a supergraph with at least one extra unordered edge, with the original vertices left fixed.",
+      "dependencies": "The original page one defines the energy and page twenty-two gives the exact cutoff and class. Real symmetry makes the adjacency eigenvalue construction applicable.",
+      "hypotheses": "The original graph must admit a plane drawing. Restricting the edge set of any planar supergraph preserves a plane drawing.",
+      "nonvacuity": "Cone gluing to the two sides of an eight-cycle gives a planar bipyramid with ten vertices and twenty-four edges. The planar edge bound makes it edge maximal.",
+      "quantifiers": "The strict larger-graph quantifier covers all simple graphs on the same finite vertex type and permits a fresh drawing.",
+      "scope_and_credit": "Conjecture 9.5 part (i) belongs to Akbari and coauthors. Elphick and Linz ask the weaker bound. Correia proves the stronger bound in specified ranges and a separate hub estimate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The ten-vertex bipyramid belongs to the domain. The nine-vertex analogue is outside the asserted range.",
+      "clause": "order",
+      "conclusion": "The bound is asserted for every eligible graph at every allowed finite size, independent of maximum degree.",
+      "definitions": "Fin n provides exactly n labelled vertices. Relabelling a finite graph preserves planarity and its adjacency spectrum.",
+      "dependencies": "The original page one defines the energy and page twenty-two gives the exact cutoff and class. Real symmetry makes the adjacency eigenvalue construction applicable.",
+      "hypotheses": "The precise cutoff ten is the assumption of Conjecture 9.5 part (i), including the equality case at ten.",
+      "nonvacuity": "Cone gluing to the two sides of an eight-cycle gives a planar bipyramid with ten vertices and twenty-four edges. The planar edge bound makes it edge maximal.",
+      "quantifiers": "The universal natural order n precedes the graph quantifier, so every finite order at or above ten is covered.",
+      "scope_and_credit": "Conjecture 9.5 part (i) belongs to Akbari and coauthors. Elphick and Linz ask the weaker bound. Correia proves the stronger bound in specified ranges and a separate hub estimate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a real eigenvalue equal to negative one the summand is zero, while two repeated positive eigenvalues of value one contribute two.",
+      "clause": "positive",
+      "conclusion": "The finite sum is exactly positive square energy from the first page, with no effect from the order of the indexing.",
+      "definitions": "The adjacency matrix is real symmetric. Taking max of each eigenvalue and zero before squaring selects the positive part.",
+      "dependencies": "The original page one defines the energy and page twenty-two gives the exact cutoff and class. Real symmetry makes the adjacency eigenvalue construction applicable.",
+      "hypotheses": "Negative eigenvalues and zero contribute zero. Positive repeated eigenvalues contribute once per index.",
+      "nonvacuity": "Cone gluing to the two sides of an eight-cycle gives a planar bipyramid with ten vertices and twenty-four edges. The planar edge bound makes it edge maximal.",
+      "quantifiers": "The finite sum runs over the whole Hermitian adjacency eigenvalue indexing type with multiplicities.",
+      "scope_and_credit": "Conjecture 9.5 part (i) belongs to Akbari and coauthors. Elphick and Linz ask the weaker bound. Correia proves the stronger bound in specified ranges and a separate hub estimate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the ten-vertex bipyramid the main positive squared eigenvalue is twenty plus twice the square root of nineteen, and the two positive cycle modes add four. This exceeds thirty.",
+      "clause": "bound",
+      "conclusion": "The relation is nonstrict, agrees with part (i), and is stronger by six than the earlier three times order minus two bound.",
+      "definitions": "The quantity on the right is the previously defined positive square energy and the threshold is three times the real cast of the order.",
+      "dependencies": "The original page one defines the energy and page twenty-two gives the exact cutoff and class. Real symmetry makes the adjacency eigenvalue construction applicable.",
+      "hypotheses": "There is no degree bound, outerplanarity restriction or high-degree hub assumption in the proposed target.",
+      "nonvacuity": "Cone gluing to the two sides of an eight-cycle gives a planar bipyramid with ten vertices and twenty-four edges. The planar edge bound makes it edge maximal.",
+      "quantifiers": "The claim requires one pointwise inequality for every maximal planar graph with order at least ten.",
+      "scope_and_credit": "Conjecture 9.5 part (i) belongs to Akbari and coauthors. Elphick and Linz ask the weaker bound. Correia proves the stronger bound in specified ranges and a separate hub estimate.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3aca6a6bfcc96e73097d79cdec02301930f366ad0956a459acb70eb911173fd3",
+  "repository": "lean4human/L4H-20261228-053955-E829-PositiveSquareEnergyOfMaximalPlanarGraphs",
+  "reviewer_operation": "site-review-O4QHXe9a74IB7yW2T5HZyOQP1qJW8NR13Y4oYvJ8rl8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed claim is part (i) of Conjecture 9.5. The planarity encoding has distinct vertices, continuous simple edge arcs, arc interiors away from all vertices and no crossing of distinct arc interiors. The edge-maximality condition allows redrawing and is equivalent to failure after adding a missing edge by planarity of subgraphs. A maximal planar graph of this order is connected. All adjacency eigenvalues are counted with multiplicity and exactly the positive ones contribute. Both statements retain the inclusive lower cutoff and nonstrict inequality. For the ten-vertex bipyramid, the constant cycle mode and the symmetric hub mode give positive eigenvalue one plus the square root of nineteen, while the first two nonconstant positive cycle modes contribute four in total. Its square energy exceeds thirty. The frozen Lean definition passed strict elaboration and independent checking.",
+  "source_digest": "830de164b0db21b894b3e07c05c8a6e89808390c17b62b47bb6d050a364ef2c5",
+  "target_id": "proposition"
+}
