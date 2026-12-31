@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": ".chrono-harness/filemap.project.json",
+      "owner": "maintenance",
+      "surface": "judge-policy",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {"role": "data", "roots": []}
+    },
+    {
+      "path": "docs/research/degree-five-energy/FrozenEnergyBridge.lean",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [{"kind": "runtime-input", "to": "file:docs/research/degree-five-energy/replay.sh"}],
+      "verification": {"role": "data", "roots": []}
+    },
+    {
+      "path": "docs/research/degree-five-energy/MomentArithmetic.lean",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [{"kind": "runtime-input", "to": "file:docs/research/degree-five-energy/replay.sh"}],
+      "verification": {"role": "data", "roots": []}
+    },
+    {
+      "path": "docs/research/degree-five-energy/README.md",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {"role": "data", "roots": []}
+    },
+    {
+      "path": "docs/research/degree-five-energy/replay.sh",
+      "owner": "research",
+      "surface": "documentation",
+      "cost": "unmeasured",
+      "edges": [],
+      "verification": {"role": "data", "roots": []}
+    }
+  ]
+}
